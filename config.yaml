@@ -1,0 +1,146 @@
+# 桌面文件整理配置
+# 配置文件类型到目标文件夹的映射
+
+file_type_mapping:
+    # 图片文件
+    images:
+        folder: 'Images'
+        extensions:
+            - '.jpg'
+            - '.jpeg'
+            - '.png'
+            - '.gif'
+            - '.bmp'
+            - '.tiff'
+            - '.svg'
+            - '.webp'
+            - '.ico'
+            - '.raw'
+
+    # 文档文件
+    documents:
+        folder: 'Documents'
+        extensions:
+            - '.pdf'
+            - '.doc'
+            - '.docx'
+            - '.xls'
+            - '.xlsx'
+            - '.ppt'
+            - '.pptx'
+            - '.txt'
+            - '.rtf'
+            - '.odt'
+            - '.ods'
+            - '.odp'
+
+    # 视频文件
+    videos:
+        folder: 'Videos'
+        extensions:
+            - '.mp4'
+            - '.avi'
+            - '.mkv'
+            - '.mov'
+            - '.wmv'
+            - '.flv'
+            - '.webm'
+            - '.m4v'
+            - '.3gp'
+            - '.mpeg'
+            - '.mpg'
+
+    # 音频文件
+    audio:
+        folder: 'Audio'
+        extensions:
+            - '.mp3'
+            - '.wav'
+            - '.flac'
+            - '.aac'
+            - '.ogg'
+            - '.wma'
+            - '.m4a'
+            - '.opus'
+
+    # 压缩文件
+    archives:
+        folder: 'Archives'
+        extensions:
+            - '.zip'
+            - '.rar'
+            - '.7z'
+            - '.tar'
+            - '.gz'
+            - '.bz2'
+            - '.xz'
+            - '.tar.gz'
+            - '.tar.bz2'
+
+    # 代码文件
+    code:
+        folder: 'Code'
+        extensions:
+            - '.py'
+            - '.js'
+            - '.html'
+            - '.css'
+            - '.java'
+            - '.cpp'
+            - '.c'
+            - '.h'
+            - '.cs'
+            - '.php'
+            - '.rb'
+            - '.go'
+            - '.rust'
+            - '.swift'
+            - '.kt'
+            - '.scala'
+            - '.json'
+            - '.xml'
+            - '.yaml'
+            - '.yml'
+            - '.sql'
+
+    # 可执行文件（排除，不移动）
+    executables:
+        folder: null # null表示不移动这类文件
+        extensions:
+            - '.exe'
+            - '.msi'
+            - '.app'
+            - '.deb'
+            - '.rpm'
+            - '.dmg'
+
+# 设置
+settings:
+    # 桌面路径（将自动检测用户桌面）
+    desktop_path: 'auto'
+
+    # 是否创建子文件夹（如果不存在）
+    create_folders: true
+
+    # 是否覆盖已存在的文件
+    overwrite_existing: false
+
+    # 是否显示详细日志
+    verbose: true
+
+    # 排除的文件夹（不处理这些文件夹中的文件）
+    exclude_folders:
+        - 'Recycle Bin'
+        - '$RECYCLE.BIN'
+        - 'System Volume Information'
+        - '.git'
+        - '.svn'
+        - 'node_modules'
+        - '__pycache__'
+
+    # 排除的文件名模式
+    exclude_files:
+        - 'desktop.ini'
+        - 'Thumbs.db'
+        - '.DS_Store'
+        - '*.lnk' # 快捷方式文件
